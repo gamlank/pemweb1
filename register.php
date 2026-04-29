@@ -6,7 +6,7 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Register - JKW Express</title>
+    <title>Register</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
     <style>
         body {
@@ -44,11 +44,32 @@
                         <input name="password" type="password" class="form-control" id="passwordRegister" placeholder="Buat password" required>
                     </div>
 
-                    <div class="mb-4">
+                    <div class="mb-3">
                         <label for="confirmPassword" class="form-label">Konfirmasi Password</label>
                         <input name="confirm_password" type="password" class="form-control" id="confirmPassword" placeholder="Ulangi password" required>
                     </div>
-                    
+
+					<div class="mb-3">
+                        <label for="birthDate" class="form-label">Tanggal Lahir</label>
+                        <input name="nama" type="date" class="form-control" id="birthDate" required>
+                    </div>
+					
+                    <div class="dropdown">
+                        <button class="btn btn-secondary dropdown-toggle" type="button" id="dropdownMenuButton" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false">Status Perkawinan</button>
+                        <div class="dropdown-menu" aria-labelledby="dropdownMenuButton">
+                            <a class="dropdown-item" href="#">Sudah Kawin</a>
+                            <a class="dropdown-item" href="#">Belum Kawin</a>
+                        </div>
+                    </div><br>
+                    <label for="gender" class="form-label">Jenis Kelamin</label>
+					<div class="form-check">
+							<input class="form-check-input" type="radio" name="gender" id="gender1" checked>
+							<label class="form-check-label" for="gender2">Laki-Laki</label>
+					</div>
+					<div class="form-check">
+							<input class="form-check-input" type="radio" name="gender" id="gender2">
+							<label class="form-check-label" for="gender2">Perempuan</label>
+					</div><br>
                     <div class="d-grid">
                         <button type="submit" class="btn btn-dark">Daftar Sekarang</button><br>
                         <small style="font-size: 12px; text-align: center;">
@@ -60,6 +81,6 @@
         </div>
     </div>
 </div>
-
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>
